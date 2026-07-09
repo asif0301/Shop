@@ -17,8 +17,8 @@ class AuthScreen extends StatefulWidget {
 }
 
 class _AuthScreenState extends State<AuthScreen> {
-  final emailController = TextEditingController(text: 'customer@shopease.com');
-  final passwordController = TextEditingController(text: 'password123');
+  final emailController = TextEditingController();
+  final passwordController = TextEditingController();
   bool isSignUp = false;
   bool isLoading = false;
   bool demoAccess = false;
